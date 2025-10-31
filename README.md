@@ -2,7 +2,7 @@
 
 > Trabalho 01 da disciplina Paradigmas de Programação
 > Professor: Bazilio
-> Grupo: Carol, Leticia Urbano e Yasmin Caetano
+> Grupo: Carolina Teixeira, Leticia Urbano e Yasmin Caetano
 
 Este projeto é um simulador de um pré-processador da linguagem C, desenvolvido inteiramente com HTML, CSS e JavaScript. A aplicação permite que o usuário escreva código C em um editor com abas, processe esse código (removendo comentários, expandindo macros e includes) e, em seguida, simule sua execução em um terminal falso.
 
